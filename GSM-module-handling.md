@@ -1,5 +1,6 @@
 # GSM module handling
-## Notes
+## Status
+Works poorly.
 
 ## Picocom basic tests
 
@@ -51,7 +52,19 @@ As the LEON-100 module respond with list of ints instead of one int, the modem.p
 
 After this change, sendsms.py works.
 
-# Interfacing with modem using command line tools
+# Gammu
+Works out of the box.
+
+    echo "All your base are belong to us" | gammu sendsms TEXT +420777642401
+    If you want break, press Ctrl+C...
+    Sending SMS 1/1....waiting for network answer..OK, message reference=28
+
+Requires .gammurc in home directory, with:
+
+    [gammu]
+
+    device = /dev/ttyACM99
+    connection = at115200
 
 ## References
 1. Brief overview: https://myraspberryandme.wordpress.com/2013/09/13/short-message-texting-sms-with-huawei-e220/

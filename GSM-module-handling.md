@@ -10,7 +10,10 @@
     AT+CMGS="+420777642401"<Enter>The message<Ctrl+z>
     OK
 * Power control commands
-** Set to minimum functionality: AT+CFUN
+** Set to minimum functionality: 
+    AT+CFUN=0
+** Set to full functionality
+    AT+CFUN=1
 ** Power off - you'll loose the link, though
     AT+CPWROFF
 

@@ -1,0 +1,1 @@
+Alt way: if the modem gives Cell ID data, http://cellidfinder.com/cells.

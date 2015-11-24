@@ -1,5 +1,3 @@
-# Webcam
-
 GUI utilita v distribuci je guvcview. Command line uvccapture nefunguje, protože bere první frame, je potřeba skipnout aspoň tři, aby se obraz stabilizoval.
 Bo nám to bude jedno, skip 10 zní fajn.
 

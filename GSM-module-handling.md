@@ -6,20 +6,28 @@
 
 ### SMS send and rertrieve
 * Set to text mode and send a SMS
+
     AT+CMGF=1
     OK
     AT+CMGS="+420777642401"<Enter>The message<Ctrl+z>
     OK
+
 ### Power control commands
 ** Set to minimum functionality: 
+
     AT+CFUN=0
+
 ** Set to full functionality
+
     AT+CFUN=1
+
 ** Power off - you'll loose the link, though
+
     AT+CPWROFF
 
 * Get RTC time:
   Device has RTC, but uninitialized, even if connected to network
+
     AT+CCLK?
     +CCLK: "04/01/01,00:17:41+00"
     OK

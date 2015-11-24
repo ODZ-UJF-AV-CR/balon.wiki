@@ -1,4 +1,23 @@
-# GSM modem SMS handling
+# GSM module handling
+## Notes
+
+## Picocom basic tests
+### Get network status
+
+### Send SMS
+    AT+CMGF=1
+    OK
+    AT+CMGS="+420777642401"<Enter>The message<Ctrl+z>
+    OK
+### Power control commands
+* Set to minimum functionality: AT+CFUN
+* Power off - you'll loose the link, though
+    AT+CPWROFF
+
+### Device has RTC, but uninitialized, even if connected to network
+    AT+CCLK?
+    +CCLK: "04/01/01,00:17:41+00"
+    OK
 
 ## References
 1. Brief overview: https://myraspberryandme.wordpress.com/2013/09/13/short-message-texting-sms-with-huawei-e220/

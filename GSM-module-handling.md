@@ -14,7 +14,7 @@ Get status info from the handset, here: battery=full, signal=80 %, connected to 
     ("roam",(0-1)),("smsfull",(0-1)),("gprs",(0-2)),("callsetup",(0-3)),("callheld",(0-1))
     OK
 
-### SMS send and rertrieve
+### SMS send and retrieve
 
 Set to text mode and send a SMS
 
@@ -42,6 +42,18 @@ Device has RTC, but uninitialized, although its connected to network. Get RTC ti
     AT+CCLK?
     +CCLK: "04/01/01,00:17:41+00"
     OK
+
+### Retrieve network info
+
+    AT+UDOPN=2
+    +UDOPN: 2,"EUROTEL - CZ",""
+
+Dump of CellIDs for location using http://cellidfinder.com/cells/findcell can be retrieved using +CGED command, see page 228 of the AT manual. Note that LAC and CI are HEX.
+
+    AT+CGED=3
+    +CGED: MCC:230, MNC:  2, LAC:049e, CI:0730, BSIC:15, Arfcn:00089, Arfcn_ded:INVALID_ARFCN
+
+With =0 the list of all available cells is listed; this could help if the serving one is unknown.
 
 # Interfacing with modem in Python
 As the LEON-100 module respond with list of ints instead of one int, the modem.py line 109 has to be changed to only take char 7, not chars 7: into account.

@@ -5,11 +5,16 @@
 * Get status info from the handset, here: battery=full, signal=80 %, connected to network (service=1)
 
     AT+CIND?
+
     +CIND: 5,4,1,0,0,0,0,0,2,0,0
+
     OK
+
     AT+CIND=?
+
     +CIND: ("battchg",(0-5)),("signal",(0-5)),("service",(0-1)),("sounder",(0-1)),("message",(0-1)),("call",(0-1)),
     ("roam",(0-1)),("smsfull",(0-1)),("gprs",(0-2)),("callsetup",(0-3)),("callheld",(0-1))
+
     OK
 
 

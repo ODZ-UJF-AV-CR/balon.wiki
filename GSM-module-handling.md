@@ -4,12 +4,13 @@
 ## Picocom basic tests
 * Get network status
 
-* Send SMS
+### SMS send and rertrieve
+* Set to text mode and send a SMS
     AT+CMGF=1
     OK
     AT+CMGS="+420777642401"<Enter>The message<Ctrl+z>
     OK
-* Power control commands
+### Power control commands
 ** Set to minimum functionality: 
     AT+CFUN=0
 ** Set to full functionality

@@ -2,7 +2,16 @@
 ## Notes
 
 ## Picocom basic tests
-* Get network status
+* Get status info from the handset, here: battery=full, signal=80 %, connected to network (service=1)
+
+    AT+CIND?
+    +CIND: 5,4,1,0,0,0,0,0,2,0,0
+    OK
+    AT+CIND=?
+    +CIND: ("battchg",(0-5)),("signal",(0-5)),("service",(0-1)),("sounder",(0-1)),("message",(0-1)),("call",(0-1)),
+    ("roam",(0-1)),("smsfull",(0-1)),("gprs",(0-2)),("callsetup",(0-3)),("callheld",(0-1))
+    OK
+
 
 ### SMS send and rertrieve
 * Set to text mode and send a SMS
@@ -13,18 +22,19 @@
     OK
 
 ### Power control commands
-** Set to minimum functionality: 
+* Set to minimum functionality: 
 
     AT+CFUN=0
 
-** Set to full functionality
+* Set to full functionality
 
     AT+CFUN=1
 
-** Power off - you'll loose the link, though
+* Power off - you'll loose the link, though
 
     AT+CPWROFF
 
+### Time handling
 * Get RTC time:
   Device has RTC, but uninitialized, even if connected to network
 

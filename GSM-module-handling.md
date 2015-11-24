@@ -42,6 +42,17 @@ Device has RTC, but uninitialized, although its connected to network. Get RTC ti
     +CCLK: "04/01/01,00:17:41+00"
     OK
 
+# Interfacing with modem in Python
+As the LEON-100 module respond with list of ints instead of one int, the modem.py line 109 has to be changed to only take char 7, not chars 7: into account.
+
+    cd ~/git ; git clone https://github.com/faucamp/python-gsmmodem.git
+    mkdir tmp ; cd tmp ; virtualenv gsm ; cd gsm ; source bin/activate
+    cd ~/git/python-gsmodem ; python setup.py install
+
+After this change, sendsms.py works.
+
+# Interfacing with modem using command line tools
+
 ## References
 1. Brief overview: https://myraspberryandme.wordpress.com/2013/09/13/short-message-texting-sms-with-huawei-e220/
 1. Non-Python way: Gammu, http://wammu.eu/gammu/

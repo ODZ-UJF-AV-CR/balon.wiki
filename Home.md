@@ -2,8 +2,7 @@
 
 Mezistav:
 
-* Senzory z desek čtou, CPU teplotní senzor funguje (cputemp.sh).
-* GPS se chytá, Python příklad na zobrazení dat funguje, čas dává.
-* GSM modul se tu a tam sekne, ale obecně funguje a fungují příklady pro odpověď na dial in i posílání SMS v Pythonu.
+* Senzory z desek čtou, CPU teplotní senzor funguje (cputemp.sh), společně s GSM se to loguje (monitor.py)
+* GSM modul odpovídá na call zasláním SMS s polohou.
 * Webkamera funguje (v Pythonu i v shell skriptu).
 

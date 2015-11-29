@@ -70,6 +70,7 @@ As the LEON-100 module respond with list of ints instead of one int, the modem.p
 
 After this change, sendsms.py works.
 
+(Presently the virtualenv is not used and the packages are installed systemwide.)
 
 # Gammu
 Works out of the box.

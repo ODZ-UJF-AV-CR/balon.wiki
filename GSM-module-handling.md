@@ -1,6 +1,6 @@
 # GSM module handling
 ## Status
-Works poorly.
+Needs further attention.
 
 ## Picocom basic tests
 
@@ -55,6 +55,12 @@ Dump of CellIDs for location using http://cellidfinder.com/cells/findcell can be
 
 With =0 the list of all available cells is listed; this could help if the serving one is unknown.
 
+### Comm snooping:
+
+In order to see the data as scrolling list, remapping the CR to CRLF helps:
+
+    picocom --imap crcrlf /dev/ttyUSB0
+
 # Interfacing with modem in Python
 As the LEON-100 module respond with list of ints instead of one int, the modem.py line 109 has to be changed to only take char 7, not chars 7: into account.
 
@@ -63,6 +69,7 @@ As the LEON-100 module respond with list of ints instead of one int, the modem.p
     cd ~/git/python-gsmodem ; python setup.py install
 
 After this change, sendsms.py works.
+
 
 # Gammu
 Works out of the box.

@@ -85,6 +85,10 @@ Requires .gammurc in home directory, with:
     device = /dev/ttyACM99
     connection = at115200
 
+# Data link
+
+ppp is set up to connect using Vodafone GPRS network (pon/poff), using /etc/ppp/options configuration file (see system/etc/ppp directory in the repository).
+
 ## References
 1. Brief overview: https://myraspberryandme.wordpress.com/2013/09/13/short-message-texting-sms-with-huawei-e220/
 1. Non-Python way: Gammu, http://wammu.eu/gammu/

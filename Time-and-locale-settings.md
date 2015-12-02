@@ -1,3 +1,7 @@
+# Time:
+Time is set either via NTP (if available) or from GPS signal.
+
+# Locale:
 Místo Austrálie docela pomůže:
 
     echo Etc/UTC >/etc/timezone

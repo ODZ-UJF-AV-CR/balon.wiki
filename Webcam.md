@@ -1,3 +1,15 @@
+# Video recording
+VGA h264 with main profile, takes 1 CPU, recording ends after 30 s:
+`avconv -f video4linux2 -video_size 640x480 -i /dev/video0 -t 30 -preset fast -profile:v main -pix_fmt yuv420p -r 10 -y webcam.mkv`
+
+VGA resolution MPEG4 with approx 1 Mbps stream:
+
+`avconv -f video4linux2 -video_size 640x480 -pix_fmt yuv420p -r 10 -i /dev/video1 -vcodec mpeg4 -qscale:v 3 webcam.avi`
+
+h264, VGA, load cca 1x CPU:
+
+`avconv -f video4linux2 -video_size 640x480 -pix_fmt yuv420p -r 30 -i /dev/video1 -preset superfast -profile:v main webcam.mkv`
+
 ## Python:
 Kamera je dostupná na /dev/video0 přes UVC ovladač. S ním umí pracovat pygame.camera. V monitor.py zahrnuto vlákno, které jednou za čas udělá snímek.
 

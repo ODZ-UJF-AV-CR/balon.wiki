@@ -3,6 +3,8 @@
 VGA h264 with main profile, takes 1 CPU, recording ends after 25 s:
 `avconv -f video4linux2 -video_size 640x480 -r 30 -i /dev/video1 -t 25 -preset superfast -profile:v main -pix_fmt yuv420p -r 30 -y webcam.mkv`
 
+With fast preset you get a better image, but 360% CPU consumption. If fast is desired, r has to be limited to 10 to keep it running in parallel.
+
 VGA resolution MPEG4 with approx 1 Mbps stream:
 
 `avconv -f video4linux2 -video_size 640x480 -pix_fmt yuv420p -r 10 -i /dev/video1 -vcodec mpeg4 -qscale:v 3 webcam.avi`

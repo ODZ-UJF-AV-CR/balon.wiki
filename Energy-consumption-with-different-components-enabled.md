@@ -8,7 +8,7 @@
     system + i2c + pcrd + GPRS connected GSM + GPS + passive webcam: 380 mA
     system + i2c + pcrd + SSH over GSM + GPS + passive webcam: 420 mA
     system + i2c + pcrd + GPRS transmitting GSM + GPS + passive webcam: 500 mA
-    system + i2c + pcrd + SSH over GSM + GPS + active webcam: 500 mA
+    system + i2c + pcrd + SSH over GSM + GPS + active webcam: 540 mA
 
 
 

@@ -5,7 +5,7 @@
  * CONV - RDD **PIC16F87xTQ4401B**
  * POWER - POWER **PIC16F87xTQ4401B**
  * POWER - R2 **R01A**
- * POWER - R4 **R01A*
+ * POWER - R4 **R01A**
  * SDO - B2 **VLT01A 1.8/5V**
  * SCK - B3 **VLT01A 1.8/5V**
 
@@ -30,7 +30,7 @@
  * red - R2 **R01A**
 
 * #####GPS pi NAV
- * **POWER OUT I2CHUB02B**
+ * POWER OUT **I2CHUB02B**
 
 * #####GSM01A
  * POWER OUT - DTR **GSM01A**

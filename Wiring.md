@@ -86,7 +86,7 @@
  * POWER 5V - Vcc B **VLT01A 1.8/5V**
 
 * #####PIC16F87xTQ4401B
- * POWER - POWER **ADCmonoSPI01B
+ * POWER - POWER **ADCmonoSPI01B**
  * RDD - CONV **ADCmonoSPI01B**
  * RD2 - (black) **CANDY DETECTOR**
  * 10 K - **CANDY DETECTOR**
@@ -143,4 +143,4 @@
  * A3 - SCLK **ODROID U3**
  * Vcc B - POWER 5V **ODROID U3**
  * B1 - RD1 **PIC167877**
- * Vcc A - Vcc A **VLT01A
+ * Vcc A - Vcc A **VLT01A**

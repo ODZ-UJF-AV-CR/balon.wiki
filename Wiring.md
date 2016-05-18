@@ -127,7 +127,7 @@
  * B6 - TXD **GSM01A**
  * B7 - RXD **GSM01A**
  * Vcc B - POWER OUT **I2CHUB02B**
- * Vcc B - POWER OUT ** I2CHUB02B**
+ * Vcc B - POWER OUT **I2CHUB02B**
  * Vcc A - 1.8 V **ODROID U3**
  * Vcc A - 1.8 V **ODROID U3**
  * A6 - TX **ODROID U3**

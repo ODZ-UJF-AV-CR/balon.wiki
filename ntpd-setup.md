@@ -10,10 +10,10 @@ Once GPS acquires 3-D fix, even after cold boot, ntp sets the time correctly.
     # 
     driftfile /var/lib/ntp/ntp.drift
     # GPS data reference via SHM (NTP0)
-    server 127.127.28.0 true
-    fudge 127.127.28.0 refid GPS
+    #server 127.127.28.0 true
+    #fudge 127.127.28.0 refid GPS
     # NMEA
-    server 127.127.20.0 prefer true
+    server 127.127.20.0 prefer true minpoll 4 maxpoll 4
     fudge 127.127.20.0 flag1 1 flag3 1 refid PPK
     # Should enable another skips after initial one
     tinker panic 0
@@ -31,10 +31,11 @@ Once GPS acquires 3-D fix, even after cold boot, ntp sets the time correctly.
 Running `ppstest /dev/pps0` shows PPS as available, but so far the ntp does not seem to use it.
 
 ## GPS NMEA driver:
-
+Uses /dev/gps0 device, which points to ttyACM0. Utilizes GPMRC records.
 
 # Notes:
 If time skip would be extreme (such as from 1980), removing drift file helps.
+NMEA driver seems valid, even if alone.
 
 # Known issues:
 For GPS source via SHM.

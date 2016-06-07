@@ -35,5 +35,5 @@ Anyway, the GPS daemon source alone seems to never get the fix. Together with th
 If time skip would be extreme (such as from 1980), removing drift file helps.
 NMEA driver seems valid, even if alone.
 
-# Known issues:
-For GPS source via SHM.
+# See also:
+[http://nlug.ml1.co.uk/2012/01/ntpq-p-output/831](http://nlug.ml1.co.uk/2012/01/ntpq-p-output/831)

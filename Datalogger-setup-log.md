@@ -33,7 +33,24 @@ ntp.conf configured as:
     restrict 127.0.0.1
     restrict ::1
 
+**But this clashes with the gpsd as it attempts to open the ttyS2 concurrently. One option is to use two outputs (ttyACM0 for the USB readout and ntp daemon and ttyS2 for gpsd).
+Second is to get the ntp running with the gpsd.**
 
+## Alternative way for time: Chrony
+This does work with gpsd out of the box, with no PPS support 
+
+    refclock SHM 0 refid GPS 
+    makestep 0.1 -1
+    keyfile /etc/chrony/chrony.keys
+    commandkey 1
+    driftfile /var/lib/chrony/chrony.drift
+    # log tracking measurements statistics
+    # logdir /var/log/chrony
+    dumponexit
+    dumpdir /var/lib/chrony
+    local stratum 10
+    logchange 0.5
+    rtconutc
 
 ## Data store
 Data shall be stored to SD card. 32 GB SD card with ext4 mounted at /data, bound to /dev/mmcblk1p1 in fstab.

@@ -1,18 +1,19 @@
 # Goal
 Setup for data acquisition from GPS, humidity, altimet, NB 
 
-# GPSd setup
+# Steps
+## GPSd setup
 
-# NTP setup
+## NTP setup
 
-# Data store
-Data to SD card.
+## Data store
+Data shall be stored to SD card. 32 GB SD card with ext4 mounted at /data, bound to /dev/mmcblk1p1 in fstab.
 
-# DHCP server setup
+## DHCP server setup
 
-# Basic web server setup
+## Basic web server setup
 
-# LCD display status info
+## LCD display status info
 
 # Todo
 ## Dashboard

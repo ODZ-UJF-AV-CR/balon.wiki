@@ -10,34 +10,11 @@ Machine reachable at adsb.local.
 `dpkg-reconfigure gpsd`
 Autostart yes, usb automatically no, device `/dev/ttyS2`, options `-n`, sock keep default.
 
-## NTP setup
-`cd /etc && cp ntp.conf ntp.conf.dist`
-
-ntp.conf configured as:
-
-    # /etc/ntp.conf, configuration for ntpd; see ntp.conf(5) for help
-    # Maybe this is not used?
-    # pps /dev/pps0 assert hardpps
-    # 
-    driftfile /var/lib/ntp/ntp.drift
-    # GPS data reference via SHM (NTP0)
-    #server 127.127.28.0 true
-    #fudge 127.127.28.0 refid GPS
-    # NMEA
-    server 127.127.20.0 prefer true minpoll 4 maxpoll 4
-    fudge 127.127.20.0 flag1 1 flag3 1 refid PPK
-    # Should enable another skips after initial one
-    tinker panic 0
-    # Do not share anything by deafult but local users are fine
-    restrict default ignore
-    restrict 127.0.0.1
-    restrict ::1
-
-**But this clashes with the gpsd as it attempts to open the ttyS2 concurrently. One option is to use two outputs (ttyACM0 for the USB readout and ntp daemon and ttyS2 for gpsd).
-Second is to get the ntp running with the gpsd.**
-
 ## Alternative way for time sync from GPS: Chrony
-This does work with gpsd out of the box, with no PPS support.
+Previously, ntp was used for time synchronization. 
+But this clashes with the gpsd as it attempts to open the ttyS2 concurrently. One option is to use two outputs (ttyACM0 for the USB readout and ntp daemon and ttyS2 for gpsd).
+
+Chrony takes about one minute to synchronize, this is the `chrony.conf` used:
 
     refclock SHM 0 refid GPS poll 2 trust
     makestep 0.1 -1

@@ -49,7 +49,10 @@ Modified `/etc/udhcpd.conf` to:
     option	lease	864000		# 10 days of seconds
  
 ## Basic web server setup
-First we'll try lighttpd.
+First we'll try lighttpd. The setup was modified to include:
+
+    server.document-root        = "/data"
+    server.dir-listing          = "enable"
 
 ## LCD display status info
 

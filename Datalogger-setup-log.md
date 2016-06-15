@@ -4,7 +4,7 @@ Machine reachable at adsb.local.
 
 # Steps
 ## Packages
-`apt-get install ntp ntpdate gpsd gpsd-clients`
+`apt-get install ntp ntpdate gpsd gpsd-clients udhcpd`
 
 ## GPSd setup
 `dpkg-reconfigure gpsd`
@@ -34,6 +34,18 @@ Data shall be stored to SD card. 32 GB SD card with ext4 mounted at /data, bound
 
 ## DHCP server setup
 IP set in `nm-connection-manager` to 192.168.0.5 static, gw 192.168.0.1, so the network would be accessible.
+
+Edited `/etc/default/udhcpd` to enable the daemon start.
+
+Modified `/etc/udhcpd.conf` to:
+
+    start		192.168.0.20	#default: 192.168.0.20
+    end		192.168.0.40	#default: 192.168.0.254
+    interface	eth1		#default: eth0
+    option	domain	local
+    option	lease	864000		# 10 days of seconds
+ 
+
 
 ## Basic web server setup
 

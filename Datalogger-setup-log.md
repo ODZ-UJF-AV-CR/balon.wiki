@@ -33,6 +33,7 @@ Chrony takes about one minute to synchronize, this is the `chrony.conf` used:
 Data shall be stored to SD card. 32 GB SD card with ext4 mounted at /data, bound to /dev/mmcblk1p1 in fstab.
 
 ## DHCP server setup
+IP set in `nm-connection-manager` to 192.168.0.5 static, gw 192.168.0.1, so the network would be accessible.
 
 ## Basic web server setup
 

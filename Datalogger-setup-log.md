@@ -2,7 +2,10 @@
 Setup for data acquisition from GPS, humidity, altimet, NB 
 
 # Steps
+## Packages
+`apt-get install ntp ntpdate gpsd gpsd-clients`
 ## GPSd setup
+
 
 ## NTP setup
 

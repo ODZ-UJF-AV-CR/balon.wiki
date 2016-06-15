@@ -4,7 +4,7 @@ Machine reachable at adsb.local.
 
 # Steps
 ## Packages
-`apt-get install ntp ntpdate gpsd gpsd-clients udhcpd lighttpd`
+`apt-get install ntp ntpdate gpsd gpsd-clients udhcpd lighttpd pyserial`
 
 Disabled GUI:
 `update-rc.d -f lightdm remove`

@@ -4,7 +4,10 @@ Machine reachable at adsb.local.
 
 # Steps
 ## Packages
-`apt-get install ntp ntpdate gpsd gpsd-clients udhcpd`
+`apt-get install ntp ntpdate gpsd gpsd-clients udhcpd lighttpd`
+
+Disabled GUI:
+`update-rc.d -f lightdm remove`
 
 ## GPSd setup
 `dpkg-reconfigure gpsd`
@@ -45,9 +48,8 @@ Modified `/etc/udhcpd.conf` to:
     option	domain	local
     option	lease	864000		# 10 days of seconds
  
-
-
 ## Basic web server setup
+First we'll try lighttpd.
 
 ## LCD display status info
 

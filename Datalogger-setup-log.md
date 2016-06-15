@@ -1,9 +1,11 @@
 # Goal
-Setup for data acquisition from GPS, humidity, altimet, NB 
+Setup for data acquisition from GPS, humidity, altimet, NB.
+Machine reachable at adsb.local.
 
 # Steps
 ## Packages
 `apt-get install ntp ntpdate gpsd gpsd-clients`
+
 ## GPSd setup
 `dpkg-reconfigure gpsd`
 Autostart yes, usb automatically no, device `/dev/ttyS2`, options `-n`, sock keep default.

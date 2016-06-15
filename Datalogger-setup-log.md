@@ -11,6 +11,8 @@ Autostart yes, usb automatically no, device `/dev/ttyS2`, options `-n`, sock kee
 ## NTP setup
 `cd /etc && cp ntp.conf ntp.conf.dist`
 
+ntp.conf configured as:
+
     # /etc/ntp.conf, configuration for ntpd; see ntp.conf(5) for help
     # Maybe this is not used?
     # pps /dev/pps0 assert hardpps

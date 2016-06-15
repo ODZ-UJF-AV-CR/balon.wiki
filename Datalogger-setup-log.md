@@ -36,8 +36,9 @@ ntp.conf configured as:
 **But this clashes with the gpsd as it attempts to open the ttyS2 concurrently. One option is to use two outputs (ttyACM0 for the USB readout and ntp daemon and ttyS2 for gpsd).
 Second is to get the ntp running with the gpsd.**
 
-## Alternative way for time: Chrony
-This does work with gpsd out of the box, with no PPS support 
+## Alternative way for time sync from GPS: Chrony
+This does work with gpsd out of the box, with no PPS support.
+It takes about one minute after getting fix to set the system time.
 
     refclock SHM 0 refid GPS 
     makestep 0.1 -1

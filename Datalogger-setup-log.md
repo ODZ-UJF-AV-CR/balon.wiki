@@ -38,9 +38,8 @@ Second is to get the ntp running with the gpsd.**
 
 ## Alternative way for time sync from GPS: Chrony
 This does work with gpsd out of the box, with no PPS support.
-It takes about one minute after getting fix to set the system time.
 
-    refclock SHM 0 refid GPS 
+    refclock SHM 0 refid GPS poll 2 trust
     makestep 0.1 -1
     keyfile /etc/chrony/chrony.keys
     commandkey 1

@@ -6,8 +6,11 @@ Machine reachable at adsb.local.
 ## Packages
 `apt-get install ntp ntpdate gpsd gpsd-clients udhcpd lighttpd pyserial`
 
-Disabled GUI:
-`update-rc.d -f lightdm remove`
+## Disabled GUI and set time zone
+
+    update-rc.d -f lightdm remove
+    echo Etc/UTC >/etc/timezone
+    sudo dpkg-reconfigure --frontend noninteractive tzdata
 
 ## GPSd setup
 `dpkg-reconfigure gpsd`

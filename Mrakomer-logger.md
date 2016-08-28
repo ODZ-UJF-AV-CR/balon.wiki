@@ -116,3 +116,7 @@
 		    },
 	    ],
     }
+
+## NTP
+
+Timezone set to Iceland

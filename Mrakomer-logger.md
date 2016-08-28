@@ -4,8 +4,7 @@
 
 /etc/modules
 
-  aml_i2c
-
+    aml_i2c
 
 
 ## Autorun

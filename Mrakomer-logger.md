@@ -1,6 +1,6 @@
 ## I2C
 
-`sudo adduser odroid i2c`
+`sudo adduser odroid i2c`  end reboot
 
 /etc/modules
 

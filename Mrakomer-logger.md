@@ -21,7 +21,9 @@
 
 ## Upload Configuration
 
-~/mrakomer/station
+mkdir ~/mrakomer/station/data
+
+~/mrakomer/station/meteo.json
 
     {
 	    "logging": [

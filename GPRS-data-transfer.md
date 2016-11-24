@@ -6,6 +6,8 @@ As rough estimate, full-throughput data transfer on EDGE, with good signal raise
 
 PPP link can not run together with callback handler. So makes sense either on start --- to stream data live and see it die, after landing or during the free fall to download everything before end-of-live event.
 
+[Detailed description of MLAB GSM module. ](http://wiki.mlab.cz/doku.php?id=cs:gsm)
+
 # Purpose
 * **Live log/debug stream**  --- netcat logging from the monitor.py script or tail -f from the data log.
 * **Transfer of recorded data** --- either via compressed SCP, rsync, git, or simply by netcat piping. We would likely be interested to get the data in reverse order, pack by pack, as to preferably see what died when, at first.

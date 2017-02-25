@@ -43,10 +43,18 @@ Package for UVC camera settings, available in Ubuntu. Needs permissions to acces
 >      Entity: 1, Pad 0, Flags: 1
 
 ## v4l-utils
-### v4l-ctl
+### v4l2-ctl
+Listing webcams:
+`# v4l2-ctl --list-devices`
+>HD Pro Webcam C920 (usb-0000:00:14.0-1):
+>	/dev/video1
+>
+> Integrated Camera (usb-0000:00:1a.0-1.6):
+>	/dev/video0
+
 Similarly for a generic v4l device, this enables setting the video parameters.
 
-`v4l-ctl -l`
+`v4l2-ctl -l`
 >                     brightness (int)    : min=-64 max=64 step=1 default=-16 value=-16
 >                       contrast (int)    : min=0 max=95 step=1 default=28 value=83
 >                     saturation (int)    : min=0 max=100 step=1 default=40 value=74

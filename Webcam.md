@@ -27,4 +27,7 @@ fswebcam -r 1600x1200 --png 3 -D 1 -S 10 -F 20 --save shot.png
 Větší rozlišení to zdá se nedá. PNG komprese docela trvá (při level 9), D je delay, S je skip na začátku, F je kolik sloučit frames do výsledku. Kritické je S, než kamera nastaví gain, aby bylo něco vidět, trvá to.
 
 # See also:
-''uvcdynctrl'' package for UVC camera settings
+## uvcdynctrl 
+Package for UVC camera settings, available in Ubuntu. Needs permissions to access /dev/media0, /dev/media1 in order to work.
+
+uvcdynctrl -l 

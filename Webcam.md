@@ -34,3 +34,10 @@ Větší rozlišení to zdá se nedá. PNG komprese docela trvá (při level 9),
 Package for UVC camera settings, available in Ubuntu. Needs permissions to access /dev/media0, /dev/media1 in order to work.
 
 `uvcdynctrl -l` 
+
+> Listing available devices:
+>  video1   HD Pro Webcam C920
+>    Media controller device: /dev/media1
+>    Entity 1: HD Pro Webcam C920. Type: 65537, Revision: 0, Flags: 1, Group-id: 0, Pads: 1, Links: 0
+>      Device node
+>      Entity: 1, Pad 0, Flags: 1

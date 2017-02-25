@@ -52,6 +52,10 @@ Listing webcams:
 > Integrated Camera (usb-0000:00:1a.0-1.6):
 >	/dev/video0
 
+`# v4l-ctl --all` displays current default settings. 
+
+`v4l2-ctl --set-fmt-video=width=1920,height=1080,pixelformat=1` and this switches the default to FullHD, H.264 stream.
+
 Show frame sizes (for image capture): 
 `v4l2-ctl -d /dev/video1 --list-framesizes=YUYV`
 

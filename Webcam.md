@@ -69,7 +69,7 @@ Show frame sizes (for image capture):
 `v4l2-ctl -d /dev/video1 --list-framesizes=YUYV`
 
 Set frame rate (does not seem to work, though):
-`v4l2-ctl -d /dev/video0 --set-parm=30
+`v4l2-ctl -d /dev/video0 --set-parm=30`
 
 Setting the video parameters, see `v4l2-ctl -l`
 

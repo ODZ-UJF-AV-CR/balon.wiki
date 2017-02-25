@@ -52,23 +52,4 @@ Listing webcams:
 > Integrated Camera (usb-0000:00:1a.0-1.6):
 >	/dev/video0
 
-Similarly for a generic v4l device, this enables setting the video parameters.
-
-`v4l2-ctl -l`
->                     brightness (int)    : min=-64 max=64 step=1 default=-16 value=-16
->                       contrast (int)    : min=0 max=95 step=1 default=28 value=83
->                     saturation (int)    : min=0 max=100 step=1 default=40 value=74
->                            hue (int)    : min=-180 max=180 step=1 default=0 value=3
-> white_balance_temperature_auto (bool)   : default=1 value=1
->                          gamma (int)    : min=48 max=300 step=1 default=100 value=100
->           power_line_frequency (menu)   : min=0 max=2 default=2 value=1
->      white_balance_temperature (int)    : min=2800 max=6500 step=1 default=4600 value=4600 flags=inactive
->                      sharpness (int)    : min=1 max=7 step=1 default=1 value=1
->         backlight_compensation (int)    : min=0 max=2 step=1 default=0 value=0
->                  exposure_auto (menu)   : min=0 max=3 default=3 value=0
->              exposure_absolute (int)    : min=1 max=5000 step=1 default=333 value=333 flags=inactive
->         exposure_auto_priority (bool)   : default=0 value=1
->                   pan_absolute (int)    : min=-36000 max=36000 step=3600 default=0 value=0
->                  tilt_absolute (int)    : min=-36000 max=36000 step=3600 default=0 value=0
->                  zoom_absolute (int)    : min=0 max=10 step=1 default=0 value=0
->                        privacy (bool)   : default=0 value=0
+Similarly for a generic v4l device, this enables setting the video parameters, see `v4l2-ctl -l`

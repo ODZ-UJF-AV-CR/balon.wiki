@@ -52,4 +52,10 @@ Listing webcams:
 > Integrated Camera (usb-0000:00:1a.0-1.6):
 >	/dev/video0
 
-Similarly for a generic v4l device, this enables setting the video parameters, see `v4l2-ctl -l`
+Show frame sizes (for image capture): 
+`v4l2-ctl -d /dev/video1 --list-framesizes=YUYV`
+
+Setting the video parameters, see `v4l2-ctl -l`
+
+## Web notes on H.264 and C920
+* [Logitech C920, streaming H.264](https://wiki.matthiasbock.net/index.php/Logitech_C920,_streaming_H.264)

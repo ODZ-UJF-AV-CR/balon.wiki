@@ -1,5 +1,12 @@
 # Video recording
 
+## Hardware assisted encoding, on C920
+
+Save to file:
+    v4l2-ctl --set-fmt-video=width=1920,height=1080,pixelformat=1
+    cvlc v4l2:///dev/video0:chroma=h264:width=2534:height=1560:fps=24 --sout 'file/ps:test.avi' -vvv
+
+## Software assisted encoding
 VGA h264 with main profile, takes 1 CPU, recording ends after 25 s:
 
 `avconv -f video4linux2 -video_size 640x480 -r 30 -i /dev/video1 -t 25 -preset superfast -profile:v main -pix_fmt yuv420p -r 30 -y webcam.mkv`
@@ -60,6 +67,9 @@ Show frame sizes (for image capture):
 `v4l2-ctl -d /dev/video1 --list-framesizes=YUYV`
 
 Setting the video parameters, see `v4l2-ctl -l`
+
+It is also possible to manipulate the camera led:
+`v4l2-ctl --device=/dev/video0 --set-ctrl=led1_mode=2,led1_frequency=50`
 
 ## Web notes on H.264 and C920
 * [Logitech C920, streaming H.264](https://wiki.matthiasbock.net/index.php/Logitech_C920,_streaming_H.264)

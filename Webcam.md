@@ -3,8 +3,8 @@
 ## Hardware assisted encoding, on C920
 
 Save to file:
-    v4l2-ctl --set-fmt-video=width=1920,height=1080,pixelformat=1
-    cvlc v4l2:///dev/video0:chroma=h264:width=2534:height=1560:fps=24 --sout 'file/ps:test.avi' -vvv
+`v4l2-ctl --set-fmt-video=width=1920,height=1080,pixelformat=1`
+`cvlc v4l2:///dev/video0:chroma=h264:width=2534:height=1560:fps=30 --sout 'file/ps:test.avi' -vvv`
 
 ## Software assisted encoding
 VGA h264 with main profile, takes 1 CPU, recording ends after 25 s:

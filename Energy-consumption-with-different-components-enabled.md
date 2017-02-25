@@ -1,3 +1,12 @@
+## 2017
+    system + i2c + enabled GSM + passive C920 webcam : 323 mA
+    system + i2c + enabled GSM + FullHD H.264 stream to file : 487 mA
+    
+### C920 webcam
+Streaming to file using HW encoding takes approx. 160 mA.
+
+## 2015
+
     system + i2c: 247 mA 
     system + i2c + pcrd + unused GSM: 310 mA 
     system + i2c + pcrd + stopped GSM: 310 mA 

@@ -1,10 +1,11 @@
-## Scripting/notes
+## Mezistav:
+## Nefunguje:
+* m_i2c ... baterka vrací nesmysly
 
-Mezistav:
+## Funguje:
+* m_cpu funguje
 
-* Senzory z desek čtou, CPU teplotní senzor funguje (cputemp.sh), společně s GSM se to loguje (monitor.py)
-* GSM modul odpovídá na call zasláním SMS s polohou.
-* Webkamera funguje (v Pythonu i v shell skriptu).
-* GSM vypínání a vynucený restart není odladěný
-
-
+## Nevyzkoušeno:
+* m_webcam 
+* m_pcrd ... zatím není proti čemu testovat
+* m_gsm ... python-gsm neobsahuje patche potřebné pro běh s LEON100, asi bude třeba opravit od VŠ z Jamaica

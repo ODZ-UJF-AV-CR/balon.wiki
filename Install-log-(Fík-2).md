@@ -22,6 +22,7 @@ IP address is assigned by DHCP, points to x.x.x.71.
 
 ### Using GPS as time source
 
+Add "-n" option into /etc/default/gpsd. Restart services.
 Use this chrony.conf to use only the gps as time source:
 
     refclock SHM 0 refid GPS poll 2 trust

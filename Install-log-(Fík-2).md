@@ -19,3 +19,22 @@ IP address is assigned by DHCP, points to x.x.x.71.
     apt-get update && apt-get upgrade
     apt-get install gpsd gpsd-clients chrony
 
+
+### Using GPS as time source
+
+Use this chrony.conf to use only the gps as time source:
+
+    refclock SHM 0 refid GPS poll 2 trust
+    makestep 0.1 -1
+    keyfile /etc/chrony/chrony.keys
+    commandkey 1
+    driftfile /var/lib/chrony/chrony.drift
+    # log tracking measurements statistics
+    # logdir /var/log/chrony
+    dumponexit
+    dumpdir /var/lib/chrony
+    local stratum 10
+    logchange 0.5
+    rtconutc
+
+When all works, disable logging by commenting out the logdir line.

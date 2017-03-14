@@ -14,3 +14,8 @@ IP address is assigned by DHCP, points to x.x.x.71.
 ### Time zone setup
     echo Etc/UTC >/etc/timezone
     sudo dpkg-reconfigure --frontend noninteractive tzdata
+
+### Packages
+    apt-get update && apt-get upgrade
+    apt-get install gpsd gpsd-clients chrony
+

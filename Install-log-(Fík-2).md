@@ -9,4 +9,5 @@ After first boot, the system performed some configuration and rebooted.
 ### Hostname config
 
 Edit /etc/hostname and /etc/hosts, replace odroid by balon in both files. 
+IP address is assigned by DHCP, points to x.x.x.71.
 

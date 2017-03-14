@@ -1,0 +1,12 @@
+## Preparing eMMC for boot
+
+System eMMC card flashed with ubuntu 16.04.2 c1 minimal image.
+microSDXC slot on external card reader attached to USB was used.
+After first boot, the system performed some configuration and rebooted.
+
+## System configuration
+
+### Hostname config
+
+Edit /etc/hostname and /etc/hosts, replace odroid by balon in both files. 
+

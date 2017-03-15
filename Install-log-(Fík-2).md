@@ -89,7 +89,7 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
 
 USB-to-4xRS232 ports are attached at /dev/ttyUSB[0-4]. Modem is at /dev/ttyUSB0.
 
-    apt-get install gammu gammu-smsd gammu-doc
+    apt-get install gammu gammu-smsd gammu-doc python-gammu
 
 For manual gammu use by odroid user, create .gammurc in home directory, with:
     [gammu]

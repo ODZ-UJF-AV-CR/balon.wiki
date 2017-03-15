@@ -137,7 +137,7 @@ One way to do this is to add the user to the gammu group (using vigr and vigr -s
 
 ### Packages
 
-    apt-get install fswebcam uvcdynctrl guvcview
+    apt-get install fswebcam uvcdynctrl guvcview vlc-nox
 
 ### Checks
     

@@ -13,6 +13,9 @@ This approach does not handle modem shutdown.
 
 More elegant would be to use python-gammu library as interface, described [here](https://wammu.eu/docs/manual/python/index.html).
 
+## TODO: Save Candy data
+* **Description:** Record data from ttyUSB3 into file.
+
 ## TODO: Still imager service
 
 * **Description:** Save recorded still images from secondary camera

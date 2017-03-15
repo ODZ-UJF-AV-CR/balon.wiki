@@ -124,6 +124,9 @@ SMS can be inserted into the queue by:
 
     gammu-smsd-inject TEXT +420777642401 -text "All your base are belong to us"
 
+In order for this to work, the user invoking the command must have write access to the gammu data directories.
+One way to do this is to add the user to the gammu group (using vigr and vigr -s as root).
+
 # Todo:
 * Test if Gammu can provide all needed info from modem.
 * Create wrapper script for reading from Candy, runnable as system service.

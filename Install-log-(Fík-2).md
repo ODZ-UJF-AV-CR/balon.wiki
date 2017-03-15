@@ -19,7 +19,7 @@ IP address is assigned by DHCP, points to x.x.x.71.
     apt-get update && apt-get upgrade
     apt-get install gpsd gpsd-clients chrony
 
-**Note: gpsd version is too old in Ubuntu. Should be rebuild.**
+**Note: gpsd version is too old in Ubuntu. Should be rebuilt.**
 
 ### Using GPS as time source
 

@@ -1,13 +1,10 @@
 # External services
 ## GPS daemon
-
-Available as system service, automatically started on boot.
+* **Description:** Available as system service, automatically started on boot.
 
 ## Gammu GSM modem service
-* **Description** 
-* **Note:**
-
-Available as system service, automatically started on boot.
+* **Description:** Handles sending and receiving SMS using the GPRS modem.
+* **Note:** Available as system service, automatically started on boot.
 
 SMS can be injected into the queue by:
    gammu-smsd-inject TEXT +420777642401 -text "All your base are belong to us"

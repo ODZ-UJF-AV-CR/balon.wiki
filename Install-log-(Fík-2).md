@@ -7,10 +7,8 @@ After first boot, the system performed some configuration and rebooted.
 
 ### Attach SD card for data storage
 
-Two storage devices are installed:
-* 32 GB SD card with ext4, at /data. Odroid writable directory is /data/balon
-* eMMC card with system
-
+Two storage devices are installed: eMMC card with system, 32 GB SD card,.
+To attach the SD card for storage:
 
     mkdir -p /data
     fdisk /dev/mmcblk1 ...create Linux partition over whole SD

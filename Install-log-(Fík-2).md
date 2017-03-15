@@ -83,6 +83,8 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
 
 USB-to-4xRS232 ports are attached at /dev/ttyUSB[0-4]. Modem is at /dev/ttyUSB0.
 
+    apt-get install gammu gammu-smsd gammu-doc
+
 # Todo:
 * Test if Gammu can provide all needed info from modem.
 * Create wrapper script for reading from Candy, runnable as system service.

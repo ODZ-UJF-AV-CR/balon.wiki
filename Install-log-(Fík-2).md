@@ -79,7 +79,15 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
     mount /data
     mkdir -p /data/balon
 
+## Enabling the GSM modem
+
+
+
 # Todo:
-* Mount SD card for data storage.
+* Test if Gammu can provide all needed info from modem.
+* Create wrapper script for reading from Candy, runnable as system service.
+* Create wrapper script for video and image recording, runnable as system service.
+* Using Windows tool very that the GPS stays in airborne mode.
 * Recompile new version of gpsd.
 * Setup PPS for chrony.
+* Make the /root as read-only as possible.

@@ -70,6 +70,12 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
     sudo modprobe aml_i2c
     echo "aml_i2c " >> /etc/modules
 
+## Attach SD card for data storage
+
+    mkdir -p /data
+    fdisk /dev/mmcblk1 ...create Linux partition over whole SD
+    mkfs.ext4 -L data /dev/mmcblk1p1
+
 # Todo:
 * Mount SD card for data storage.
 * Recompile new version of gpsd.

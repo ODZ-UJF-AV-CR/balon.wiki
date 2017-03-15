@@ -65,6 +65,11 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
     sudo python setup.py install
     sudo ldconfig
 
+### i2c
+
+    sudo modprobe aml_i2c
+    echo "aml_i2c " >> /etc/modules
+
 # Todo:
 * Mount SD card for data storage.
 * Recompile new version of gpsd.

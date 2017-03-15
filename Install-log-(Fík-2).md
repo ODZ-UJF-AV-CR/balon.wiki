@@ -23,8 +23,8 @@ IP address is assigned by DHCP, points to x.x.x.71.
 ### Using GPS as time source
 
 Add "-n" option into /etc/default/gpsd. Alter chrony init.d script to require gpsd:
-   # Required-Start:    $remote_fs $gpsd
-   # Required-Stop:     $remote_fs $gpsd
+`# Required-Start:    $remote_fs $gpsd`
+`# Required-Stop:     $remote_fs $gpsd`
 
 
 Restart services.

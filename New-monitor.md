@@ -13,11 +13,14 @@ This approach does not handle modem shutdown.
 
 More elegant would be to use python-gammu library as interface, described [here](https://wammu.eu/docs/manual/python/index.html).
 
-## Still imager service
+## TODO: Still imager service
 
+* **Description:** Save recorded still images from secondary camera
+* **On start:**  Start loop, where in each iteration a free disk space is checked and images is saved from the camera.
+* **On status:** Report OK if images are being saved, ERROR if it can not be.
+* **On stop:** Abort the recording process gracefully.
 
-
-## Video recording service
+## TODO: Video recording service
 
 * **Description:** Save recorded video from C920 to disk, in manageable chunks.
 * **On start:**  Start loop, where in each iteration a free disk space is checked and VLC is started to stream from the camera to disk file. 

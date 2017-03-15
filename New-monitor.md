@@ -52,5 +52,6 @@ If video recording is in progress, fswebcam image capture fails:
 fik2/vlc_file.sh records video into date-time.avi on the SD card.
 
 ### Todo:
+* **Recording resolution must be lowered as this eats too much of the bandwidth**
 * Fix video device assignment.
 * Implement restart on failure.

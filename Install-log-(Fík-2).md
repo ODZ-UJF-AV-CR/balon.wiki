@@ -68,6 +68,9 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
     git clone https://github.com/MLAB-project/pymlab
     cd pymlab/
     sudo python setup.py develop
+    sudo apt-get install python-pip
+    sudo pip install pymlab
+    sudo pip install -U pip setuptools
 
 ### i2c-tools
 

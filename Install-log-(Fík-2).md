@@ -75,6 +75,9 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
     mkdir -p /data
     fdisk /dev/mmcblk1 ...create Linux partition over whole SD
     mkfs.ext4 -L data /dev/mmcblk1p1
+    echo 'LABEL=data /data ext4 defaults 0 0' >>/etc/fstab
+    mount /data
+    mkdir -p /data/balon
 
 # Todo:
 * Mount SD card for data storage.

@@ -23,9 +23,32 @@ More elegant would be to use python-gammu library as interface, described [here]
 * **On status:** Report OK if images are being saved, ERROR if it can not be.
 * **On stop:** Abort the recording process gracefully.
 
+### Status:
+
+If video recording is in progress, fswebcam image capture fails:
+
+    odroid@balon:~/git/balon/fik2$ fswebcam 
+    --- Opening /dev/video0...
+    Trying source module v4l2...
+    /dev/video0 opened.
+    No input was specified, using the first.
+    Adjusting resolution from 384x288 to 320x240.
+    Error starting stream.
+    VIDIOC_STREAMON: No space left on device
+    Unable to use mmap. Using read instead.
+    Unable to use read.
+
 ## TODO: Video recording service
 
 * **Description:** Save recorded video from C920 to disk, in manageable chunks.
 * **On start:**  Start loop, where in each iteration a free disk space is checked and VLC is started to stream from the camera to disk file. 
 * **On status:** Report OK if the video is being recorded, ERROR if it can not be.
 * **On stop:** Abort the recording process gracefully.
+
+### Done:
+
+fik2/vlc_file.sh records video into date-time.avi on the SD card.
+
+### Todo:
+* Fix video device assignment.
+* Implement restart on failure.

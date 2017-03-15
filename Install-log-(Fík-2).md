@@ -1,8 +1,24 @@
-## Preparing eMMC for boot
+## Hardware config
 
+### Preparing eMMC for boot 
 System eMMC card flashed with ubuntu 16.04.2 c1 minimal image.
 microSDXC slot on external card reader attached to USB was used.
 After first boot, the system performed some configuration and rebooted.
+
+### Attach SD card for data storage
+
+Two storage devices are installed:
+* 32 GB SD card with ext4, at /data. Odroid writable directory is /data/balon
+* eMMC card with system
+
+
+    mkdir -p /data
+    fdisk /dev/mmcblk1 ...create Linux partition over whole SD
+    mkfs.ext4 -L data /dev/mmcblk1p1
+    echo 'LABEL=data /data ext4 defaults 0 0' >>/etc/fstab
+    mount /data
+    mkdir -p /data/balon
+    chmod a+rwx /data/balon
 
 ## System configuration
 
@@ -70,19 +86,6 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
     sudo modprobe aml_i2c
     echo "aml_i2c " >> /etc/modules
 
-## Attach SD card for data storage
-
-Two storage devices are installed:
-* 32 GB SD card with ext4, at /data. Odroid writable directory is /data/balon
-* eMMC card with system
-
-    mkdir -p /data
-    fdisk /dev/mmcblk1 ...create Linux partition over whole SD
-    mkfs.ext4 -L data /dev/mmcblk1p1
-    echo 'LABEL=data /data ext4 defaults 0 0' >>/etc/fstab
-    mount /data
-    mkdir -p /data/balon
-    chmod a+rwx /data/balon
 
 ## Enabling the GSM modem
 

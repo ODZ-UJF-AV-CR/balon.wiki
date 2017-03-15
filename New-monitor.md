@@ -38,6 +38,8 @@ If video recording is in progress, fswebcam image capture fails:
     Unable to use mmap. Using read instead.
     Unable to use read.
 
+**Reason for this is overload of the USB bandwidth.**
+
 ## TODO: Video recording service
 
 * **Description:** Save recorded video from C920 to disk, in manageable chunks.

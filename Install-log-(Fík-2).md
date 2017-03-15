@@ -90,6 +90,35 @@ For manual gammu use by odroid user, create .gammurc in home directory, with:
     device = /dev/ttyACM99
     connection = at115200
 
+### Configuring gammu-smsd
+
+root@balon:/etc# cat gammu-smsdrc 
+# Configuration file for Gammu SMS Daemon
+
+Before starting the daemon, edit /etc/gammu-smsd to:
+
+    # Gammu library configuration, see gammurc(5)
+    [gammu]
+    # Please configure this!
+    port = /dev/ttyUSB0
+    connection = at9600
+    # Debugging
+    logformat = textall
+
+    # SMSD configuration, see gammu-smsdrc(5)
+    [smsd]
+    service = files
+    logfile = syslog
+    # Increase for debugging information
+    debuglevel = 255
+
+    # Paths where messages are stored
+    inboxpath = /var/spool/gammu/inbox/
+    outboxpath = /var/spool/gammu/outbox/
+    sentsmspath = /var/spool/gammu/sent/
+    errorsmspath = /var/spool/gammu/error/
+
+
 # Todo:
 * Test if Gammu can provide all needed info from modem.
 * Create wrapper script for reading from Candy, runnable as system service.

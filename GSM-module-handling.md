@@ -86,6 +86,10 @@ Requires .gammurc in home directory, with:
     device = /dev/ttyACM99
     connection = at115200
 
+## CellID to position
+
+To convert CellID data to position, http://cellidfinder.com/cells.
+
 ## References
 1. Brief overview: https://myraspberryandme.wordpress.com/2013/09/13/short-message-texting-sms-with-huawei-e220/
 1. Non-Python way: Gammu, http://wammu.eu/gammu/

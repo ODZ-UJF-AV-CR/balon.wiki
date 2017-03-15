@@ -92,11 +92,9 @@ For manual gammu use by odroid user, create .gammurc in home directory, with:
 
 ### Configuring gammu-smsd
 
-root@balon:/etc# cat gammu-smsdrc 
-# Configuration file for Gammu SMS Daemon
-
 Before starting the daemon, edit /etc/gammu-smsd to:
 
+    # Configuration file for Gammu SMS Daemon
     # Gammu library configuration, see gammurc(5)
     [gammu]
     # Please configure this!

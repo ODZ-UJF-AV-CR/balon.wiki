@@ -47,3 +47,8 @@ When all works, disable logging by commenting out the logdir and log lines. PPS 
 Possibly, see [this.](http://odroid.com/dokuwiki/doku.php?id=en:c1_gpio_pps)
 
 To verify that chrony uses the gps as source, try `chronyc sources`.
+
+# Todo:
+* Mount SD card for data storage.
+* Recompile new version of gpsd.
+* Setup PPS for chrony.

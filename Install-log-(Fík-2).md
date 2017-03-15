@@ -72,6 +72,10 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
 
 ## Attach SD card for data storage
 
+Two storage devices are installed:
+* 16 GB SD card with ext4, at /data. Odroid writable directory is /data/balon
+* eMMC card with system
+
     mkdir -p /data
     fdisk /dev/mmcblk1 ...create Linux partition over whole SD
     mkfs.ext4 -L data /dev/mmcblk1p1

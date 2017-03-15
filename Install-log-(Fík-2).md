@@ -44,3 +44,5 @@ Use this chrony.conf to use only the gps as time source:
 
 When all works, disable logging by commenting out the logdir line. PPS does not work yet.
 Possibly, see [this.](http://odroid.com/dokuwiki/doku.php?id=en:c1_gpio_pps)
+
+To verify that chrony uses the gps as source, try `chronyc sources`.

@@ -85,6 +85,11 @@ USB-to-4xRS232 ports are attached at /dev/ttyUSB[0-4]. Modem is at /dev/ttyUSB0.
 
     apt-get install gammu gammu-smsd gammu-doc
 
+For manual gammu use by odroid user, create .gammurc in home directory, with:
+    [gammu]
+    device = /dev/ttyACM99
+    connection = at115200
+
 # Todo:
 * Test if Gammu can provide all needed info from modem.
 * Create wrapper script for reading from Candy, runnable as system service.

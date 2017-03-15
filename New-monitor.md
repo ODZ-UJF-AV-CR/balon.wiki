@@ -4,6 +4,8 @@
 Available as system service, automatically started on boot.
 
 ## Gammu GSM modem service
+* **Description** 
+* **Note:**
 
 Available as system service, automatically started on boot.
 

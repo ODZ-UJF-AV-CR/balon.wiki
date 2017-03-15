@@ -82,6 +82,7 @@ Two storage devices are installed:
     echo 'LABEL=data /data ext4 defaults 0 0' >>/etc/fstab
     mount /data
     mkdir -p /data/balon
+    chmod a+rwx /data/balon
 
 ## Enabling the GSM modem
 

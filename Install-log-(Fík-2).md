@@ -133,6 +133,17 @@ SMS can be inserted into the queue by:
 In order for this to work, the user invoking the command must have write access to the gammu data directories.
 One way to do this is to add the user to the gammu group (using vigr and vigr -s as root).
 
+## Webcam
+
+### Packages
+
+    apt-get install fswebcam uvcdynctrl guvcview
+
+### Checks
+    
+
+### 
+
 # Todo:
 * Test if Gammu can provide all needed info from modem.
 * Create wrapper script for reading from Candy, runnable as system service.

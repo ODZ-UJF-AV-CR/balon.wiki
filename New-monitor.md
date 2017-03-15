@@ -12,4 +12,4 @@ SMS can be injected into the queue by:
 
 This approach does not handle modem shutdown.
 
-More elegant would be to use python-gammu library as interface.
+More elegant would be to use python-gammu library as interface, described [here](https://wammu.eu/docs/manual/python/index.html).

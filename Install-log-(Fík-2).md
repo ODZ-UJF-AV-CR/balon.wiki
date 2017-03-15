@@ -118,6 +118,13 @@ Before starting the daemon, edit /etc/gammu-smsd to:
     sentsmspath = /var/spool/gammu/sent/
     errorsmspath = /var/spool/gammu/error/
 
+Now start the service, `service gammu-smsd start` as root.
+
+Status of modem and communication can be checked by `gammu-smsd-monitor`.
+
+SMS can be inserted into the queue by:
+
+    gammu-smsd-inject TEXT +420777642401 -text "All your base are belong to us"
 
 # Todo:
 * Test if Gammu can provide all needed info from modem.

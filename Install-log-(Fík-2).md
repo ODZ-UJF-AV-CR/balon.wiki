@@ -48,6 +48,23 @@ Possibly, see [this.](http://odroid.com/dokuwiki/doku.php?id=en:c1_gpio_pps)
 
 To verify that chrony uses the gps as source, try `chronyc sources`.
 
+### Pymlab
+
+    sudo apt-get install libudev-dev libusb-1.0-0-dev libhidapi-dev python-setuptools python-smbus python-numpy cython git
+    git clone https://github.com/MLAB-project/pymlab
+    cd pymlab/
+    sudo python setup.py develop
+
+### i2c-tools
+
+    git clone https://github.com/MLAB-project/i2c-tools.git
+    cd i2c-tools
+    make EXTRA="py-smbus"
+    sudo make install
+    cd py-smbus
+    sudo python setup.py install
+    sudo ldconfig
+
 # Todo:
 * Mount SD card for data storage.
 * Recompile new version of gpsd.

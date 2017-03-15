@@ -23,9 +23,8 @@ IP address is assigned by DHCP, points to x.x.x.71.
 ### Using GPS as time source
 
 Add "-n" option into /etc/default/gpsd. Alter chrony init.d script to require gpsd:
-`# Required-Start:    $remote_fs $gpsd`
-`# Required-Stop:     $remote_fs $gpsd`
-
+    `# Required-Start:    $remote_fs $gpsd`
+    `# Required-Stop:     $remote_fs $gpsd`
 
 Restart services.
 Use this chrony.conf to use only the gps as time source:
@@ -43,4 +42,5 @@ Use this chrony.conf to use only the gps as time source:
     logchange 0.5
     rtconutc
 
-When all works, disable logging by commenting out the logdir line.
+When all works, disable logging by commenting out the logdir line. PPS does not work yet.
+Possibly, see [this.](http://odroid.com/dokuwiki/doku.php?id=en:c1_gpio_pps)

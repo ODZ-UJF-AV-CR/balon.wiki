@@ -145,6 +145,7 @@ One way to do this is to add the user to the gammu group (using vigr and vigr -s
 ### 
 
 # Todo:
+* Either assign video devices always to same cameras or detect cameras, so this is not necessary.
 * Test if Gammu can provide all needed info from modem.
 * Create wrapper script for reading from Candy, runnable as system service.
 * Create wrapper script for video and image recording, runnable as system service.

@@ -81,7 +81,7 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
 
 ## Enabling the GSM modem
 
-
+USB-to-4xRS232 ports are attached at /dev/ttyUSB[0-4]. Modem is at /dev/ttyUSB0.
 
 # Todo:
 * Test if Gammu can provide all needed info from modem.

@@ -67,6 +67,7 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
     sudo apt-get install libudev-dev libusb-1.0-0-dev libhidapi-dev python-setuptools python-smbus python-numpy cython git
     git clone https://github.com/MLAB-project/pymlab
     cd pymlab/
+    git checkout dev
     sudo python setup.py develop
     sudo apt-get install python-pip
     sudo pip install pymlab

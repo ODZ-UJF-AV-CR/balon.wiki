@@ -87,7 +87,7 @@ To verify that chrony uses the gps as source, try `chronyc sources`.
 
     sudo modprobe aml_i2c
     echo "aml_i2c " >> /etc/modules
-
+    sudo adduser odroid i2c
 
 ## Enabling the GSM modem
 

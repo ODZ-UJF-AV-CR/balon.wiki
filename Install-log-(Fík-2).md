@@ -144,7 +144,10 @@ One way to do this is to add the user to the gammu group (using vigr and vigr -s
     apt-get install fswebcam uvcdynctrl v4l-utils vlc-nox
 
 ### Checks
-    
+
+## Serial console on ttyUSB3:
+
+    systemctl enable serial-getty@ttyUSB3.service
 
 ### 
 

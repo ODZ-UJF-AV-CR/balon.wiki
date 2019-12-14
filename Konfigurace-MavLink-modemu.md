@@ -1,26 +1,28 @@
-`port is        : /dev/ttyUSB0`
-`flowcontrol    : none`
-`baudrate is    : 57600`
-`parity is      : none`
-`databits are   : 8`
-`stopbits are   : 1`
-`escape is      : C-a`
-`local echo is  : no`
-`noinit is      : no`
-`noreset is     : no`
-`nolock is      : no`
-`send_cmd is    : sz -vv`
-`receive_cmd is : rz -vv -E`
-`imap is        : `
-`omap is        : `
-`emap is        : crcrlf,delbs,`
+```
+port is        : /dev/ttyUSB0`
+flowcontrol    : none`
+baudrate is    : 57600
+parity is      : none
+databits are   : 8
+stopbits are   : 1
+escape is      : C-a
+local echo is  : no
+noinit is      : no
+noreset is     : no
+nolock is      : no
+send_cmd is    : sz -vv
+receive_cmd is : rz -vv -E
+imap is        : 
+omap is        : 
+emap is        : crcrlf,delbs,
+```
 
-`Aktivace AT módu`
+Aktivace AT módu
 
 `+++`
 `+++`
 
-
+```
 `OK`
 `AT`
 `OK`
@@ -51,3 +53,4 @@ OK
 AT&W
 OK
 ATZ `
+```
